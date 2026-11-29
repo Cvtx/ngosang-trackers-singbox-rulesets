@@ -3,8 +3,18 @@
   "rules": [
     {
       "domain": [
-        "tracker.dler.com",
-        "tracker.dler.org"
+        "open.tracker.cl"
+      ],
+      "network": [
+        "tcp"
+      ],
+      "port": [
+        1337
+      ]
+    },
+    {
+      "domain": [
+        "tracker.dler.com"
       ],
       "network": [
         "tcp"
@@ -40,19 +50,7 @@
     },
     {
       "domain": [
-        "tracker.torrent.eu.org"
-      ],
-      "network": [
-        "udp"
-      ],
-      "port": [
-        451
-      ]
-    },
-    {
-      "domain": [
         "open.demonii.com",
-        "open.tracker.cl",
         "tracker.bittor.pw",
         "tracker.opentrackr.org"
       ],
@@ -78,9 +76,11 @@
       "domain": [
         "exodus.desync.com",
         "explodie.org",
+        "tracker.dler.org",
+        "tracker.edkj.club",
+        "tracker.gmi.gd",
+        "tracker.ixuexi.click",
         "tracker.nyaa.vc",
-        "tracker.opentrackr.com",
-        "tracker.peerfect.org",
         "tracker.qu.ax",
         "tracker.t-rb.org"
       ],
