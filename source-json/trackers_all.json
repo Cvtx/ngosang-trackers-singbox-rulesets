@@ -27,6 +27,7 @@
         "tr.nyacat.pw",
         "track3r.site",
         "tracker.7471.top",
+        "tracker.aburaya.live",
         "tracker.foreverpirates.co",
         "tracker.nekomi.cn",
         "tracker.pmman.tech",
@@ -123,6 +124,17 @@
     },
     {
       "domain": [
+        "tracker.torrent.eu.org"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        451
+      ]
+    },
+    {
+      "domain": [
         "t1.itrus.su",
         "t2.itrus.su"
       ],
@@ -136,8 +148,8 @@
     {
       "domain": [
         "bittorrent-tracker.e-n-c-r-y-p-t.net",
-        "kolankoalastree.newtrackon.co.nz",
         "open.demonii.com",
+        "open.tracker.cl",
         "tracker.004430.xyz",
         "tracker.bittor.pw",
         "tracker.okade.pro",
@@ -174,6 +186,17 @@
     },
     {
       "domain": [
+        "tr3.ysagin.top"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        2715
+      ]
+    },
+    {
+      "domain": [
         "admin.52ywp.com",
         "evan.im",
         "exodus.desync.com",
@@ -189,7 +212,7 @@
         "tracker.cn.nyaa.net",
         "tracker.dler.org",
         "tracker.edkj.club",
-        "tracker.filemail.com",
+        "tracker.flatuslifir.is",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
         "tracker.ixuexi.click",
@@ -212,8 +235,7 @@
     },
     {
       "domain": [
-        "archive.torrentonline.cc",
-        "whybother.torrentonline.cc"
+        "archive.torrentonline.cc"
       ],
       "network": [
         "udp"
