@@ -3,7 +3,8 @@
   "rules": [
     {
       "domain": [
-        "tracker.dler.com"
+        "tracker.dler.com",
+        "tracker.dler.org"
       ],
       "network": [
         "tcp"
@@ -78,11 +79,10 @@
       "domain": [
         "exodus.desync.com",
         "explodie.org",
-        "tracker.dler.org",
         "tracker.gmi.gd",
         "tracker.nyaa.vc",
-        "tracker.qu.ax",
-        "tracker.t-rb.org"
+        "tracker.peerfect.org",
+        "tracker.qu.ax"
       ],
       "network": [
         "udp"

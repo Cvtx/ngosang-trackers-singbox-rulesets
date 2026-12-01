@@ -148,6 +148,7 @@
     {
       "domain": [
         "bittorrent-tracker.e-n-c-r-y-p-t.net",
+        "kolankoalastree.newtrackon.co.nz",
         "open.demonii.com",
         "open.tracker.cl",
         "tracker.004430.xyz",
@@ -212,10 +213,13 @@
         "tracker.cn.nyaa.net",
         "tracker.dler.org",
         "tracker.edkj.club",
-        "tracker.flatuslifir.is",
+        "tracker.farted.net",
+        "tracker.filemail.com",
+        "tracker.fnix.net",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
         "tracker.ixuexi.click",
+        "tracker.k.vu",
         "tracker.nyaa.net",
         "tracker.nyaa.vc",
         "tracker.opentrackr.com",
@@ -231,6 +235,17 @@
       ],
       "port": [
         6969
+      ]
+    },
+    {
+      "domain": [
+        "anime-tracker.aruku.kro.kr"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        8081
       ]
     },
     {
