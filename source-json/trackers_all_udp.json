@@ -131,8 +131,6 @@
         "tracker.dler.org",
         "tracker.edkj.club",
         "tracker.farted.net",
-        "tracker.filemail.com",
-        "tracker.fnix.net",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
         "tracker.ixuexi.click",
@@ -145,6 +143,7 @@
         "tracker.qu.ax",
         "tracker.skynetcloud.site",
         "tracker.t-rb.org",
+        "tracker.tryhackx.org",
         "tracker.wildkat.net"
       ],
       "network": [
@@ -152,17 +151,6 @@
       ],
       "port": [
         6969
-      ]
-    },
-    {
-      "domain": [
-        "anime-tracker.aruku.kro.kr"
-      ],
-      "network": [
-        "udp"
-      ],
-      "port": [
-        8081
       ]
     },
     {
