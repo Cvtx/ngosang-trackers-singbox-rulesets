@@ -25,7 +25,19 @@
     },
     {
       "domain": [
+        "tracker.renfei.net"
+      ],
+      "network": [
+        "tcp"
+      ],
+      "port": [
+        8080
+      ]
+    },
+    {
+      "domain": [
         "open.stealth.si",
+        "retracker01-msk-virt.corbina.net",
         "tracker-udp.gbitt.info",
         "tracker.corpscorp.online"
       ],
@@ -74,14 +86,12 @@
     },
     {
       "domain": [
-        "exodus.desync.com",
         "explodie.org",
         "tracker.dler.org",
         "tracker.gmi.gd",
-        "tracker.ixuexi.click",
         "tracker.nyaa.vc",
         "tracker.qu.ax",
-        "tracker.t-rb.org",
+        "tracker.theoks.net",
         "tracker.tryhackx.org"
       ],
       "network": [

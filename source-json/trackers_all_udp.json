@@ -117,7 +117,6 @@
       "domain": [
         "admin.52ywp.com",
         "evan.im",
-        "exodus.desync.com",
         "explodie.org",
         "ipv4announce.sktorrent.eu",
         "mail.segso.net",
@@ -131,6 +130,8 @@
         "tracker.dler.org",
         "tracker.edkj.club",
         "tracker.farted.net",
+        "tracker.filemail.com",
+        "tracker.fnix.net",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
         "tracker.ixuexi.click",
@@ -143,6 +144,7 @@
         "tracker.qu.ax",
         "tracker.skynetcloud.site",
         "tracker.t-rb.org",
+        "tracker.theoks.net",
         "tracker.tryhackx.org",
         "tracker.wildkat.net"
       ],
@@ -151,6 +153,17 @@
       ],
       "port": [
         6969
+      ]
+    },
+    {
+      "domain": [
+        "anime-tracker.aruku.kro.kr"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        8081
       ]
     },
     {
