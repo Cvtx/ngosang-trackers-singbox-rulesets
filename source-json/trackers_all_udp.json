@@ -71,7 +71,8 @@
         "tracker.004430.xyz",
         "tracker.bittor.pw",
         "tracker.okade.pro",
-        "tracker.opentrackr.org"
+        "tracker.opentrackr.org",
+        "tracker.startwork.cv"
       ],
       "network": [
         "udp"
@@ -117,6 +118,7 @@
       "domain": [
         "admin.52ywp.com",
         "evan.im",
+        "exodus.desync.com",
         "explodie.org",
         "ipv4announce.sktorrent.eu",
         "mail.segso.net",
@@ -130,7 +132,6 @@
         "tracker.dler.org",
         "tracker.edkj.club",
         "tracker.farted.net",
-        "tracker.filemail.com",
         "tracker.fnix.net",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
@@ -168,7 +169,8 @@
     },
     {
       "domain": [
-        "archive.torrentonline.cc"
+        "archive.torrentonline.cc",
+        "whybother.torrentonline.cc"
       ],
       "network": [
         "udp"
