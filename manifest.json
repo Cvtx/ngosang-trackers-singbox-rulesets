@@ -1,24 +1,24 @@
 {
   "source_repository": "https://github.com/ngosang/trackerslist",
   "source_branch": "master",
-  "source_commit": "01501d4a0dbb19f13478588acd42a05f74d6d462",
-  "generated_at_utc": "2026-12-04T11:33:59Z",
+  "source_commit": "f28e246dbbededee02b4918cf72ab2cc8b711b3c",
+  "generated_at_utc": "2026-12-05T04:25:29Z",
   "sing_box_version": "sing-box version unknown\n\nEnvironment: go1.27.4 linux/amd64\nCGO: enabled",
   "lists": {
     "trackers_all.txt": {
-      "valid_announce_urls": 90,
-      "unique_domains": 77,
+      "valid_announce_urls": 91,
+      "unique_domains": 78,
       "unique_ip_addresses": 0,
       "compiled_rules": 17,
-      "source_sha256": "49b67e32e4e19888d953803be01ce1ccaf3c2a28d6f96c13166f01c1b1fc197b",
-      "srs_bytes": 1458
+      "source_sha256": "7180420dd091c76f7b4ef04f7cdb2398a78d0c51d3839540148355ca227b6036",
+      "srs_bytes": 1475
     },
     "trackers_all_http.txt": {
       "valid_announce_urls": 19,
       "unique_domains": 19,
       "unique_ip_addresses": 0,
       "compiled_rules": 4,
-      "source_sha256": "ad0444698e23b009df67daeb46f1a1d6b92b32c7eb0e50ae0cac379978f6cd7d",
+      "source_sha256": "04531756840bbf1d59198a27109e75de203d689c8d2123a16747a5c641197aef",
       "srs_bytes": 377
     },
     "trackers_all_https.txt": {
@@ -26,7 +26,7 @@
       "unique_domains": 13,
       "unique_ip_addresses": 0,
       "compiled_rules": 1,
-      "source_sha256": "6440f9f7095985f339cfc38f6107c2d61105f99517b795a878649596efdcadb1",
+      "source_sha256": "bada04a192f820b35e9241400d6923e7b64bc076770073fb12101b7adcd3cbd5",
       "srs_bytes": 237
     },
     "trackers_all_i2p.txt": {
@@ -38,20 +38,20 @@
       "srs_bytes": 362
     },
     "trackers_all_ip.txt": {
-      "valid_announce_urls": 64,
+      "valid_announce_urls": 63,
       "unique_domains": 0,
-      "unique_ip_addresses": 54,
+      "unique_ip_addresses": 53,
       "compiled_rules": 14,
-      "source_sha256": "0ce4199af875a37a68eeea285b24e5de03f4116ff5b529e9af57a2fef7119ce5",
-      "srs_bytes": 452
+      "source_sha256": "3889fa3d51d60f68eec8c62156a14ad3d0debced65cbdd0a3c2351d607a55839",
+      "srs_bytes": 455
     },
     "trackers_all_udp.txt": {
-      "valid_announce_urls": 58,
-      "unique_domains": 58,
+      "valid_announce_urls": 59,
+      "unique_domains": 59,
       "unique_ip_addresses": 0,
       "compiled_rules": 12,
-      "source_sha256": "c7a42a8bd0eb01f10dc8f2aee3faad14c4a5c7f1f406f59b05ef131ea2e2218d",
-      "srs_bytes": 1001
+      "source_sha256": "d6266ef5b09e987fb11e0200ad1d3bffa0b8a91472e71bd72a873cbebcfb3c23",
+      "srs_bytes": 1024
     },
     "trackers_all_ws.txt": {
       "valid_announce_urls": 3,
@@ -81,16 +81,16 @@
       "valid_announce_urls": 20,
       "unique_domains": 20,
       "unique_ip_addresses": 0,
-      "compiled_rules": 7,
-      "source_sha256": "f9617b504040aa4c4eded79988cfce8b6a0b9dd6c8ac1ccc7e90c79ab2eefc88",
-      "srs_bytes": 416
+      "compiled_rules": 6,
+      "source_sha256": "ed8238fc687e36dce83c634c10a3760a039d749d370eabae9f3782868330edf5",
+      "srs_bytes": 399
     },
     "trackers_best_ip.txt": {
       "valid_announce_urls": 20,
       "unique_domains": 0,
-      "unique_ip_addresses": 18,
-      "compiled_rules": 7,
-      "source_sha256": "eb5b8dca7a786cfd31ecfc0fcb80a5e9b8dfe702c2b6f25608b85e3370736886",
+      "unique_ip_addresses": 19,
+      "compiled_rules": 6,
+      "source_sha256": "a1d87ba55b3e3011b6fbcc3c31b7bff3cec727b0b8e6ab8d5ffe2bfbebeedfb6",
       "srs_bytes": 179
     }
   }
