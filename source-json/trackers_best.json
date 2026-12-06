@@ -15,6 +15,17 @@
     },
     {
       "domain": [
+        "tracker.renfei.net"
+      ],
+      "network": [
+        "tcp"
+      ],
+      "port": [
+        8080
+      ]
+    },
+    {
+      "domain": [
         "open.stealth.si",
         "tracker-udp.gbitt.info",
         "tracker.corpscorp.online",
@@ -66,12 +77,11 @@
     },
     {
       "domain": [
-        "exodus.desync.com",
         "explodie.org",
+        "tracker.gmi.gd",
         "tracker.nyaa.vc",
         "tracker.qu.ax",
         "tracker.t-rb.org",
-        "tracker.theoks.net",
         "tracker.tryhackx.org"
       ],
       "network": [
