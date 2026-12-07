@@ -105,6 +105,28 @@
     },
     {
       "domain": [
+        "tr.btube3.com"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        2010
+      ]
+    },
+    {
+      "domain": [
+        "tr3.ysagin.top"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        2715
+      ]
+    },
+    {
+      "domain": [
         "admin.52ywp.com",
         "evan.im",
         "explodie.org",
@@ -121,6 +143,7 @@
         "tracker.edkj.club",
         "tracker.farted.net",
         "tracker.filemail.com",
+        "tracker.fnix.net",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
         "tracker.ixuexi.click",
@@ -133,7 +156,6 @@
         "tracker.qu.ax",
         "tracker.skynetcloud.site",
         "tracker.t-rb.org",
-        "tracker.tryhackx.org",
         "tracker.wildkat.net"
       ],
       "network": [

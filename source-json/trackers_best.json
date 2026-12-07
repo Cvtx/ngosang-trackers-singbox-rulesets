@@ -27,6 +27,7 @@
     {
       "domain": [
         "open.stealth.si",
+        "retracker01-msk-virt.corbina.net",
         "tracker-udp.gbitt.info",
         "tracker.corpscorp.online",
         "tracker2.dler.org"
@@ -80,9 +81,8 @@
         "explodie.org",
         "tracker.gmi.gd",
         "tracker.nyaa.vc",
-        "tracker.qu.ax",
-        "tracker.t-rb.org",
-        "tracker.tryhackx.org"
+        "tracker.peerfect.org",
+        "tracker.qu.ax"
       ],
       "network": [
         "udp"
