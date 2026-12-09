@@ -3,29 +3,20 @@
   "rules": [
     {
       "domain": [
-        "tracker2.dler.org"
+        "t1.hloli.org",
+        "track3r.site",
+        "tracker.aburaya.live"
       ],
       "network": [
         "tcp"
       ],
       "port": [
-        80
+        443
       ]
     },
     {
       "domain": [
-        "tracker.opentrackr.org"
-      ],
-      "network": [
-        "tcp"
-      ],
-      "port": [
-        1337
-      ]
-    },
-    {
-      "domain": [
-        "tracker.dler.com"
+        "tracker.qu.ax"
       ],
       "network": [
         "tcp"
@@ -63,6 +54,7 @@
         "open.demonii.com",
         "open.tracker.cl",
         "tracker.bittor.pw",
+        "tracker.opentrackr.org",
         "tracker.startwork.cv"
       ],
       "network": [
@@ -74,24 +66,12 @@
     },
     {
       "domain": [
-        "tracker.ducks.party"
-      ],
-      "network": [
-        "udp"
-      ],
-      "port": [
-        1984
-      ]
-    },
-    {
-      "domain": [
         "exodus.desync.com",
         "explodie.org",
-        "tracker.dler.org",
-        "tracker.nyaa.vc",
-        "tracker.qu.ax",
+        "tracker.edkj.club",
+        "tracker.ixuexi.click",
+        "tracker.peerfect.org",
         "tracker.t-rb.org",
-        "tracker.theoks.net",
         "tracker.tryhackx.org"
       ],
       "network": [
