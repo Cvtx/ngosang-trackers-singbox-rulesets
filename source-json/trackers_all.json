@@ -31,7 +31,8 @@
         "tracker.foreverpirates.co",
         "tracker.gcrenwp.top",
         "tracker.nekomi.cn",
-        "tracker.pmman.tech"
+        "tracker.pmman.tech",
+        "tycho.sytes.net"
       ],
       "network": [
         "tcp"
@@ -97,6 +98,7 @@
     {
       "domain": [
         "open.stealth.si",
+        "retracker01-msk-virt.corbina.net",
         "tracker-udp.gbitt.info",
         "tracker.corpscorp.online",
         "tracker.torrents.observer",
@@ -197,19 +199,7 @@
     },
     {
       "domain": [
-        "tr3.ysagin.top"
-      ],
-      "network": [
-        "udp"
-      ],
-      "port": [
-        2715
-      ]
-    },
-    {
-      "domain": [
         "admin.52ywp.com",
-        "edgev.duckdns.org",
         "evan.im",
         "exodus.desync.com",
         "explodie.org",
@@ -220,7 +210,7 @@
         "seedpeer.net",
         "t.overflow.biz",
         "tr4ck3r.duckdns.org",
-        "tracker.23794.top",
+        "tracker.bunk.im",
         "tracker.cn.nyaa.net",
         "tracker.dler.org",
         "tracker.edkj.club",
@@ -240,6 +230,7 @@
         "tracker.qu.ax",
         "tracker.skynetcloud.site",
         "tracker.t-rb.org",
+        "tracker.theoks.net",
         "tracker.tryhackx.org",
         "tracker.wildkat.net"
       ],

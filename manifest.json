@@ -1,33 +1,33 @@
 {
   "source_repository": "https://github.com/ngosang/trackerslist",
   "source_branch": "master",
-  "source_commit": "0310013001d9da1de6b09f1a8a9b2d631f2ab3d4",
-  "generated_at_utc": "2026-12-09T07:43:12Z",
-  "sing_box_version": "sing-box version unknown\n\nEnvironment: go1.27.4 linux/amd64\nCGO: enabled",
+  "source_commit": "bc6a884922cd167a0edc18affca7d5c4390768ea",
+  "generated_at_utc": "2026-12-10T11:19:15Z",
+  "sing_box_version": "sing-box version unknown\n\nEnvironment: go1.27.5 linux/amd64\nCGO: enabled",
   "lists": {
     "trackers_all.txt": {
-      "valid_announce_urls": 92,
-      "unique_domains": 79,
+      "valid_announce_urls": 93,
+      "unique_domains": 81,
       "unique_ip_addresses": 0,
-      "compiled_rules": 18,
-      "source_sha256": "a03f4ea47194276b0dc2173ae5fc129dc2ff3d968660489f39a38e34eab6e203",
-      "srs_bytes": 1469
+      "compiled_rules": 17,
+      "source_sha256": "5dad56a7597a14343b8681eda096060e92a740bede5733a8b4cd94b0f2c639da",
+      "srs_bytes": 1491
     },
     "trackers_all_http.txt": {
       "valid_announce_urls": 19,
       "unique_domains": 19,
       "unique_ip_addresses": 0,
       "compiled_rules": 4,
-      "source_sha256": "92f05204e32209c2bea1682f4b09709d71512abacaaa740ec527d290961d45d2",
+      "source_sha256": "8d33edb48f7d6b2cf74007809c0a8f27fb363bb280af16b8557cf5a6ffad86f0",
       "srs_bytes": 377
     },
     "trackers_all_https.txt": {
-      "valid_announce_urls": 13,
-      "unique_domains": 13,
+      "valid_announce_urls": 14,
+      "unique_domains": 14,
       "unique_ip_addresses": 0,
       "compiled_rules": 1,
-      "source_sha256": "7a2205b630f90a24312b0ab2ccbcf6f3f02a421904da23ec1315e92aef52b469",
-      "srs_bytes": 240
+      "source_sha256": "3fd7c3060ff41460752c86b1542348202ab370e90180b80c6637127cf7457993",
+      "srs_bytes": 251
     },
     "trackers_all_i2p.txt": {
       "valid_announce_urls": 13,
@@ -38,20 +38,20 @@
       "srs_bytes": 362
     },
     "trackers_all_ip.txt": {
-      "valid_announce_urls": 64,
+      "valid_announce_urls": 67,
       "unique_domains": 0,
-      "unique_ip_addresses": 54,
+      "unique_ip_addresses": 56,
       "compiled_rules": 15,
-      "source_sha256": "fb0c6ab13cbdbdedee412f9812b5fb96bb378627a0bfadb36023bb9628ce98ab",
-      "srs_bytes": 464
+      "source_sha256": "31524eb8b8161a6e49fa5cc0d8127bda9f9bceb152ca87d4609737a7e028177a",
+      "srs_bytes": 476
     },
     "trackers_all_udp.txt": {
       "valid_announce_urls": 60,
       "unique_domains": 60,
       "unique_ip_addresses": 0,
-      "compiled_rules": 13,
-      "source_sha256": "ccd0003a3f9627012027f2ddb6dc69b5520002ed5b4720a18d4802912090e017",
-      "srs_bytes": 1011
+      "compiled_rules": 12,
+      "source_sha256": "c13ead4abb4face69c53a3cb80707067eb2ab2c8e0e77af2d952ccac275fec33",
+      "srs_bytes": 1027
     },
     "trackers_all_ws.txt": {
       "valid_announce_urls": 3,
@@ -70,28 +70,28 @@
       "srs_bytes": 101
     },
     "trackers_all_yggdrasil_ip.txt": {
-      "valid_announce_urls": 7,
+      "valid_announce_urls": 9,
       "unique_domains": 0,
-      "unique_ip_addresses": 4,
-      "compiled_rules": 5,
-      "source_sha256": "0b148828f14b3d672544ac7605ad68fe105afcb86de505f87959d6d00792f85d",
-      "srs_bytes": 135
+      "unique_ip_addresses": 6,
+      "compiled_rules": 6,
+      "source_sha256": "2b1187ab837d21caac7fcd667ad7c53f2df671f71fb52eaeda208142be23a08c",
+      "srs_bytes": 178
     },
     "trackers_best.txt": {
       "valid_announce_urls": 20,
       "unique_domains": 20,
       "unique_ip_addresses": 0,
-      "compiled_rules": 6,
-      "source_sha256": "0af2edbb13199551262d479b951e8b935fc5112cf33a8ab57bb234617cd517ff",
-      "srs_bytes": 396
+      "compiled_rules": 5,
+      "source_sha256": "79fb80fc706a6360a4f4875478c81cec518f1988f2cae67f8084b3b8eb9ec454",
+      "srs_bytes": 401
     },
     "trackers_best_ip.txt": {
       "valid_announce_urls": 20,
       "unique_domains": 0,
-      "unique_ip_addresses": 19,
-      "compiled_rules": 6,
-      "source_sha256": "5dee70ddf0fb6b01cfc0d94a5d69c4b4d5bdd79725c025b73145dad08fad6575",
-      "srs_bytes": 176
+      "unique_ip_addresses": 18,
+      "compiled_rules": 5,
+      "source_sha256": "709542b9e88b32bba60985ebc4d5f032c593c31dd2b167d7050b07bd86785f95",
+      "srs_bytes": 174
     }
   }
 }
