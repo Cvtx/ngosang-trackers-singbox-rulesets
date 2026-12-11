@@ -64,7 +64,6 @@
     },
     {
       "domain": [
-        "bittorrent-tracker.e-n-c-r-y-p-t.net",
         "kolankoalastree.newtrackon.co.nz",
         "open.demonii.com",
         "open.tracker.cl",
@@ -116,6 +115,17 @@
     },
     {
       "domain": [
+        "tr3.ysagin.top"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        2715
+      ]
+    },
+    {
+      "domain": [
         "admin.52ywp.com",
         "evan.im",
         "exodus.desync.com",
@@ -127,13 +137,13 @@
         "seedpeer.net",
         "t.overflow.biz",
         "tr4ck3r.duckdns.org",
+        "tracker.23794.top",
         "tracker.bunk.im",
         "tracker.cn.nyaa.net",
         "tracker.dler.org",
         "tracker.edkj.club",
         "tracker.farted.net",
         "tracker.filemail.com",
-        "tracker.flatuslifir.is",
         "tracker.fnix.net",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
@@ -147,7 +157,6 @@
         "tracker.qu.ax",
         "tracker.skynetcloud.site",
         "tracker.t-rb.org",
-        "tracker.theoks.net",
         "tracker.tryhackx.org",
         "tracker.wildkat.net"
       ],
