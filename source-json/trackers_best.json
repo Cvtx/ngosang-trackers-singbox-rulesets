@@ -3,30 +3,7 @@
   "rules": [
     {
       "domain": [
-        "tracker2.dler.org"
-      ],
-      "network": [
-        "tcp"
-      ],
-      "port": [
-        80
-      ]
-    },
-    {
-      "domain": [
-        "tracker.aburaya.live"
-      ],
-      "network": [
-        "tcp"
-      ],
-      "port": [
-        443
-      ]
-    },
-    {
-      "domain": [
-        "tracker.dler.com",
-        "tracker.dler.org"
+        "tracker.dler.com"
       ],
       "network": [
         "tcp"
@@ -40,7 +17,8 @@
         "open.stealth.si",
         "retracker01-msk-virt.corbina.net",
         "tracker-udp.gbitt.info",
-        "tracker.corpscorp.online"
+        "tracker.corpscorp.online",
+        "tracker2.dler.org"
       ],
       "network": [
         "udp"
@@ -79,10 +57,12 @@
       "domain": [
         "exodus.desync.com",
         "explodie.org",
-        "tracker.edkj.club",
+        "tracker.dler.org",
         "tracker.ixuexi.click",
         "tracker.qu.ax",
-        "tracker.t-rb.org"
+        "tracker.t-rb.org",
+        "tracker.theoks.net",
+        "tracker.tryhackx.org"
       ],
       "network": [
         "udp"
