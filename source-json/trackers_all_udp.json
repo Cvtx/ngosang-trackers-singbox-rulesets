@@ -64,6 +64,7 @@
     },
     {
       "domain": [
+        "bittorrent-tracker.e-n-c-r-y-p-t.net",
         "kolankoalastree.newtrackon.co.nz",
         "open.demonii.com",
         "open.tracker.cl",
@@ -104,6 +105,17 @@
     },
     {
       "domain": [
+        "tr.btube3.com"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        2010
+      ]
+    },
+    {
+      "domain": [
         "tr3.ysagin.top"
       ],
       "network": [
@@ -122,7 +134,6 @@
         "ipv4announce.sktorrent.eu",
         "mail.segso.net",
         "ns575949.ip-51-222-82.net",
-        "opentracker.lain.moscow",
         "seedpeer.net",
         "t.overflow.biz",
         "tr4ck3r.duckdns.org",
@@ -131,6 +142,7 @@
         "tracker.dler.org",
         "tracker.edkj.club",
         "tracker.filemail.com",
+        "tracker.flatuslifir.is",
         "tracker.fnix.net",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
@@ -143,7 +155,6 @@
         "tracker.qu.ax",
         "tracker.skynetcloud.site",
         "tracker.t-rb.org",
-        "tracker.theoks.net",
         "tracker.tryhackx.org",
         "tracker.wildkat.net"
       ],
