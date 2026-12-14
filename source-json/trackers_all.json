@@ -30,8 +30,10 @@
         "tracker.aburaya.live",
         "tracker.foreverpirates.co",
         "tracker.gcrenwp.top",
+        "tracker.linvk.com",
         "tracker.nekomi.cn",
         "tracker.pmman.tech",
+        "tracker.zhuqiy.com",
         "tycho.sytes.net"
       ],
       "network": [
@@ -44,6 +46,7 @@
     {
       "domain": [
         "open.tracker.cl",
+        "tracker.bittor.pw",
         "tracker.okade.pro",
         "tracker.opentrackr.org"
       ],
@@ -56,6 +59,7 @@
     },
     {
       "domain": [
+        "opentracker.lain.moscow",
         "t.overflow.biz",
         "tracker.23794.top",
         "tracker.dhitechnical.com",
@@ -198,32 +202,23 @@
     },
     {
       "domain": [
-        "tr3.ysagin.top"
-      ],
-      "network": [
-        "udp"
-      ],
-      "port": [
-        2715
-      ]
-    },
-    {
-      "domain": [
         "admin.52ywp.com",
+        "edgev.duckdns.org",
         "evan.im",
         "exodus.desync.com",
         "explodie.org",
         "ipv4announce.sktorrent.eu",
         "mail.segso.net",
         "ns575949.ip-51-222-82.net",
+        "opentracker.lain.moscow",
         "seedpeer.net",
         "t.overflow.biz",
         "tr4ck3r.duckdns.org",
+        "tracker.23794.top",
         "tracker.bunk.im",
         "tracker.cn.nyaa.net",
         "tracker.dler.org",
         "tracker.edkj.club",
-        "tracker.filemail.com",
         "tracker.flatuslifir.is",
         "tracker.fnix.net",
         "tracker.gmi.gd",
@@ -238,7 +233,8 @@
         "tracker.skynetcloud.site",
         "tracker.t-rb.org",
         "tracker.tryhackx.org",
-        "tracker.wildkat.net"
+        "tracker.wildkat.net",
+        "udp.tracker.linvk.com"
       ],
       "network": [
         "udp"

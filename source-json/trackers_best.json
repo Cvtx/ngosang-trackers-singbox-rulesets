@@ -3,6 +3,17 @@
   "rules": [
     {
       "domain": [
+        "tracker2.dler.org"
+      ],
+      "network": [
+        "tcp"
+      ],
+      "port": [
+        80
+      ]
+    },
+    {
+      "domain": [
         "tracker.aburaya.live"
       ],
       "network": [
@@ -28,8 +39,7 @@
       "domain": [
         "open.stealth.si",
         "tracker-udp.gbitt.info",
-        "tracker.corpscorp.online",
-        "tracker2.dler.org"
+        "tracker.corpscorp.online"
       ],
       "network": [
         "udp"
