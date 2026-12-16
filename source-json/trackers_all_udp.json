@@ -129,7 +129,6 @@
       "domain": [
         "admin.52ywp.com",
         "evan.im",
-        "exodus.desync.com",
         "explodie.org",
         "ipv4announce.sktorrent.eu",
         "mail.segso.net",
@@ -180,7 +179,6 @@
     },
     {
       "domain": [
-        "archive.torrentonline.cc",
         "whybother.torrentonline.cc"
       ],
       "network": [

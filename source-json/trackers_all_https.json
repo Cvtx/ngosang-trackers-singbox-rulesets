@@ -4,6 +4,7 @@
     {
       "domain": [
         "004430.xyz",
+        "edgev.duckdns.org",
         "ht.therarbg.to",
         "open.ftorrent.com",
         "t.213891.xyz",
@@ -17,7 +18,8 @@
         "tracker.linvk.com",
         "tracker.nekomi.cn",
         "tracker.pmman.tech",
-        "tracker.zhuqiy.com"
+        "tracker.zhuqiy.com",
+        "tycho.sytes.net"
       ],
       "network": [
         "tcp"

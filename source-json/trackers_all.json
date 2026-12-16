@@ -20,6 +20,7 @@
     {
       "domain": [
         "004430.xyz",
+        "edgev.duckdns.org",
         "ht.therarbg.to",
         "open.ftorrent.com",
         "t.213891.xyz",
@@ -33,7 +34,8 @@
         "tracker.linvk.com",
         "tracker.nekomi.cn",
         "tracker.pmman.tech",
-        "tracker.zhuqiy.com"
+        "tracker.zhuqiy.com",
+        "tycho.sytes.net"
       ],
       "network": [
         "tcp"
@@ -213,7 +215,6 @@
       "domain": [
         "admin.52ywp.com",
         "evan.im",
-        "exodus.desync.com",
         "explodie.org",
         "ipv4announce.sktorrent.eu",
         "mail.segso.net",
@@ -264,7 +265,6 @@
     },
     {
       "domain": [
-        "archive.torrentonline.cc",
         "whybother.torrentonline.cc"
       ],
       "network": [
