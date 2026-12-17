@@ -3,7 +3,17 @@
   "rules": [
     {
       "domain": [
-        "t1.hloli.org",
+        "tracker2.dler.org"
+      ],
+      "network": [
+        "tcp"
+      ],
+      "port": [
+        80
+      ]
+    },
+    {
+      "domain": [
         "track3r.site",
         "tracker.aburaya.live"
       ],
@@ -29,8 +39,7 @@
       "domain": [
         "open.stealth.si",
         "tracker-udp.gbitt.info",
-        "tracker.corpscorp.online",
-        "tracker2.dler.org"
+        "tracker.corpscorp.online"
       ],
       "network": [
         "udp"
@@ -67,6 +76,7 @@
     },
     {
       "domain": [
+        "exodus.desync.com",
         "explodie.org",
         "tracker.dler.org",
         "tracker.edkj.club",

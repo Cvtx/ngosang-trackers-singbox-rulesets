@@ -129,6 +129,7 @@
       "domain": [
         "admin.52ywp.com",
         "evan.im",
+        "exodus.desync.com",
         "explodie.org",
         "ipv4announce.sktorrent.eu",
         "mail.segso.net",
@@ -152,6 +153,7 @@
         "tracker.opentrackr.com",
         "tracker.peerfect.org",
         "tracker.playground.ru",
+        "tracker.plx.im",
         "tracker.qu.ax",
         "tracker.skynetcloud.site",
         "tracker.t-rb.org",
@@ -179,6 +181,7 @@
     },
     {
       "domain": [
+        "archive.torrentonline.cc",
         "whybother.torrentonline.cc"
       ],
       "network": [
