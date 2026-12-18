@@ -26,6 +26,17 @@
     },
     {
       "domain": [
+        "tracker.opentrackr.org"
+      ],
+      "network": [
+        "tcp"
+      ],
+      "port": [
+        1337
+      ]
+    },
+    {
+      "domain": [
         "tracker.dler.com"
       ],
       "network": [
@@ -64,7 +75,6 @@
         "open.demonii.com",
         "open.tracker.cl",
         "tracker.bittor.pw",
-        "tracker.opentrackr.org",
         "tracker.startwork.cv"
       ],
       "network": [
@@ -76,13 +86,13 @@
     },
     {
       "domain": [
-        "exodus.desync.com",
         "explodie.org",
         "tracker.dler.org",
         "tracker.edkj.club",
         "tracker.ixuexi.click",
         "tracker.qu.ax",
-        "tracker.t-rb.org"
+        "tracker.t-rb.org",
+        "tracker.theoks.net"
       ],
       "network": [
         "udp"
