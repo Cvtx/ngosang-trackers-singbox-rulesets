@@ -105,30 +105,9 @@
     },
     {
       "domain": [
-        "tr.btube3.com"
-      ],
-      "network": [
-        "udp"
-      ],
-      "port": [
-        2010
-      ]
-    },
-    {
-      "domain": [
-        "tr3.ysagin.top"
-      ],
-      "network": [
-        "udp"
-      ],
-      "port": [
-        2715
-      ]
-    },
-    {
-      "domain": [
         "admin.52ywp.com",
         "evan.im",
+        "exodus.desync.com",
         "explodie.org",
         "ipv4announce.sktorrent.eu",
         "mail.segso.net",
@@ -143,7 +122,6 @@
         "tracker.dler.org",
         "tracker.edkj.club",
         "tracker.filemail.com",
-        "tracker.flatuslifir.is",
         "tracker.fnix.net",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
@@ -158,14 +136,24 @@
         "tracker.t-rb.org",
         "tracker.theoks.net",
         "tracker.tryhackx.org",
-        "tracker.wildkat.net",
-        "udp.tracker.linvk.com"
+        "tracker.wildkat.net"
       ],
       "network": [
         "udp"
       ],
       "port": [
         6969
+      ]
+    },
+    {
+      "domain": [
+        "anime-tracker.aruku.kro.kr"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        8081
       ]
     },
     {

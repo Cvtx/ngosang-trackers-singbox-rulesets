@@ -14,7 +14,6 @@
     },
     {
       "domain": [
-        "track3r.site",
         "tracker.aburaya.live"
       ],
       "network": [
@@ -22,17 +21,6 @@
       ],
       "port": [
         443
-      ]
-    },
-    {
-      "domain": [
-        "tracker.opentrackr.org"
-      ],
-      "network": [
-        "tcp"
-      ],
-      "port": [
-        1337
       ]
     },
     {
@@ -75,6 +63,7 @@
         "open.demonii.com",
         "open.tracker.cl",
         "tracker.bittor.pw",
+        "tracker.opentrackr.org",
         "tracker.startwork.cv"
       ],
       "network": [
@@ -86,6 +75,7 @@
     },
     {
       "domain": [
+        "exodus.desync.com",
         "explodie.org",
         "tracker.dler.org",
         "tracker.edkj.club",
