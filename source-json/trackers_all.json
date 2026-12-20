@@ -20,7 +20,6 @@
     {
       "domain": [
         "004430.xyz",
-        "edgev.duckdns.org",
         "ht.therarbg.to",
         "open.ftorrent.com",
         "t.213891.xyz",
@@ -189,6 +188,17 @@
     },
     {
       "domain": [
+        "tr3.ysagin.top"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        2715
+      ]
+    },
+    {
+      "domain": [
         "admin.52ywp.com",
         "evan.im",
         "exodus.desync.com",
@@ -200,15 +210,15 @@
         "seedpeer.net",
         "t.overflow.biz",
         "tr4ck3r.duckdns.org",
-        "tracker.23794.top",
         "tracker.bunk.im",
         "tracker.cn.nyaa.net",
         "tracker.dler.org",
         "tracker.edkj.club",
-        "tracker.filemail.com",
+        "tracker.flatuslifir.is",
         "tracker.fnix.net",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
+        "tracker.iperson.xyz",
         "tracker.ixuexi.click",
         "tracker.nyaa.net",
         "tracker.nyaa.vc",
@@ -242,7 +252,6 @@
     },
     {
       "domain": [
-        "archive.torrentonline.cc",
         "whybother.torrentonline.cc"
       ],
       "network": [
