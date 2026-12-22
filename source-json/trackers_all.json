@@ -3,7 +3,6 @@
   "rules": [
     {
       "domain": [
-        "004430.xyz",
         "1337.abcvg.info",
         "tr.highstar.shop",
         "tr.nyacat.pw",
@@ -19,7 +18,6 @@
     },
     {
       "domain": [
-        "004430.xyz",
         "ht.therarbg.to",
         "open.ftorrent.com",
         "t.213891.xyz",
@@ -30,7 +28,6 @@
         "tracker.aburaya.live",
         "tracker.foreverpirates.co",
         "tracker.gcrenwp.top",
-        "tracker.nekomi.cn",
         "tracker.pmman.tech",
         "tracker.zhuqiy.com"
       ],
@@ -101,6 +98,7 @@
         "retracker01-msk-virt.corbina.net",
         "tracker-udp.gbitt.info",
         "tracker.corpscorp.online",
+        "tracker.torrents.observer",
         "tracker2.dler.org"
       ],
       "network": [
@@ -150,7 +148,6 @@
         "kolankoalastree.newtrackon.co.nz",
         "open.demonii.com",
         "open.tracker.cl",
-        "tracker.004430.xyz",
         "tracker.bittor.pw",
         "tracker.okade.pro",
         "tracker.opentrackr.org",
@@ -199,8 +196,8 @@
     {
       "domain": [
         "admin.52ywp.com",
+        "edgev.duckdns.org",
         "evan.im",
-        "exodus.desync.com",
         "explodie.org",
         "ipv4announce.sktorrent.eu",
         "mail.segso.net",
@@ -209,15 +206,16 @@
         "seedpeer.net",
         "t.overflow.biz",
         "tr4ck3r.duckdns.org",
-        "tracker.23794.top",
         "tracker.bunk.im",
         "tracker.cn.nyaa.net",
         "tracker.dler.org",
         "tracker.edkj.club",
         "tracker.filemail.com",
+        "tracker.flatuslifir.is",
         "tracker.fnix.net",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
+        "tracker.iperson.xyz",
         "tracker.ixuexi.click",
         "tracker.nyaa.net",
         "tracker.nyaa.vc",
@@ -227,7 +225,6 @@
         "tracker.qu.ax",
         "tracker.skynetcloud.site",
         "tracker.t-rb.org",
-        "tracker.theoks.net",
         "tracker.tryhackx.org",
         "tracker.wildkat.net"
       ],
@@ -236,17 +233,6 @@
       ],
       "port": [
         6969
-      ]
-    },
-    {
-      "domain": [
-        "anime-tracker.aruku.kro.kr"
-      ],
-      "network": [
-        "udp"
-      ],
-      "port": [
-        8081
       ]
     },
     {
