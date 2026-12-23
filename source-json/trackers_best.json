@@ -3,8 +3,6 @@
   "rules": [
     {
       "domain": [
-        "t1.hloli.org",
-        "track3r.site",
         "tracker.aburaya.live"
       ],
       "network": [
@@ -16,9 +14,7 @@
     },
     {
       "domain": [
-        "tracker.dler.com",
-        "tracker.dler.org",
-        "tracker.edkj.club"
+        "tracker.dler.com"
       ],
       "network": [
         "tcp"
@@ -69,10 +65,14 @@
     },
     {
       "domain": [
+        "exodus.desync.com",
         "explodie.org",
+        "tracker.dler.org",
+        "tracker.edkj.club",
         "tracker.ixuexi.click",
         "tracker.qu.ax",
-        "tracker.t-rb.org"
+        "tracker.t-rb.org",
+        "tracker.theoks.net"
       ],
       "network": [
         "udp"
