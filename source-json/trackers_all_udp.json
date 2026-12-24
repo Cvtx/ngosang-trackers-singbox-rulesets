@@ -104,18 +104,19 @@
     },
     {
       "domain": [
-        "tr3.ysagin.top"
+        "tracker.bluefrog.pw"
       ],
       "network": [
         "udp"
       ],
       "port": [
-        2715
+        2710
       ]
     },
     {
       "domain": [
         "admin.52ywp.com",
+        "edgev.duckdns.org",
         "evan.im",
         "exodus.desync.com",
         "explodie.org",
@@ -132,10 +133,10 @@
         "tracker.dler.org",
         "tracker.edkj.club",
         "tracker.filemail.com",
+        "tracker.flatuslifir.is",
         "tracker.fnix.net",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
-        "tracker.iperson.xyz",
         "tracker.ixuexi.click",
         "tracker.nyaa.net",
         "tracker.nyaa.vc",
