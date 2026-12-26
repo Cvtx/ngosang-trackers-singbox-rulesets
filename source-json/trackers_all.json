@@ -20,6 +20,7 @@
     {
       "domain": [
         "004430.xyz",
+        "edgev.duckdns.org",
         "ht.therarbg.to",
         "open.ftorrent.com",
         "t.213891.xyz",
@@ -136,6 +137,17 @@
     },
     {
       "domain": [
+        "tracker.kagami.blog"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        810
+      ]
+    },
+    {
+      "domain": [
         "t1.itrus.su",
         "t2.itrus.su"
       ],
@@ -149,7 +161,6 @@
     {
       "domain": [
         "bittorrent-tracker.e-n-c-r-y-p-t.net",
-        "kolankoalastree.newtrackon.co.nz",
         "open.demonii.com",
         "open.tracker.cl",
         "tracker.bittor.pw",
@@ -211,8 +222,8 @@
     {
       "domain": [
         "admin.52ywp.com",
-        "edgev.duckdns.org",
         "evan.im",
+        "exodus.desync.com",
         "explodie.org",
         "ipv4announce.sktorrent.eu",
         "mail.segso.net",
@@ -241,8 +252,7 @@
         "tracker.t-rb.org",
         "tracker.theoks.net",
         "tracker.tryhackx.org",
-        "tracker.wildkat.net",
-        "www.2600.com"
+        "tracker.wildkat.net"
       ],
       "network": [
         "udp"
