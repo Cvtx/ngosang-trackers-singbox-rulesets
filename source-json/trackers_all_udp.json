@@ -76,6 +76,7 @@
     {
       "domain": [
         "bittorrent-tracker.e-n-c-r-y-p-t.net",
+        "kolankoalastree.newtrackon.co.nz",
         "open.demonii.com",
         "open.tracker.cl",
         "tracker.bittor.pw",
@@ -114,6 +115,17 @@
     },
     {
       "domain": [
+        "tr.btube3.com"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        2010
+      ]
+    },
+    {
+      "domain": [
         "tracker.bluefrog.pw"
       ],
       "network": [
@@ -125,20 +137,8 @@
     },
     {
       "domain": [
-        "tr3.ysagin.top"
-      ],
-      "network": [
-        "udp"
-      ],
-      "port": [
-        2715
-      ]
-    },
-    {
-      "domain": [
         "admin.52ywp.com",
         "evan.im",
-        "exodus.desync.com",
         "explodie.org",
         "ipv4announce.sktorrent.eu",
         "mail.segso.net",
@@ -147,7 +147,6 @@
         "seedpeer.net",
         "t.overflow.biz",
         "tr4ck3r.duckdns.org",
-        "tracker.23794.top",
         "tracker.bunk.im",
         "tracker.cn.nyaa.net",
         "tracker.dler.org",
