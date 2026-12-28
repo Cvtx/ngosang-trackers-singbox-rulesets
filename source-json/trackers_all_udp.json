@@ -137,7 +137,19 @@
     },
     {
       "domain": [
+        "tr3.ysagin.top"
+      ],
+      "network": [
+        "udp"
+      ],
+      "port": [
+        2715
+      ]
+    },
+    {
+      "domain": [
         "admin.52ywp.com",
+        "edgev.duckdns.org",
         "evan.im",
         "explodie.org",
         "ipv4announce.sktorrent.eu",

@@ -3,6 +3,17 @@
   "rules": [
     {
       "domain": [
+        "tracker2.dler.org"
+      ],
+      "network": [
+        "tcp"
+      ],
+      "port": [
+        80
+      ]
+    },
+    {
+      "domain": [
         "track3r.site",
         "tracker.aburaya.live"
       ],
@@ -11,17 +22,6 @@
       ],
       "port": [
         443
-      ]
-    },
-    {
-      "domain": [
-        "tracker.opentrackr.org"
-      ],
-      "network": [
-        "tcp"
-      ],
-      "port": [
-        1337
       ]
     },
     {
@@ -39,8 +39,7 @@
       "domain": [
         "open.stealth.si",
         "tracker-udp.gbitt.info",
-        "tracker.corpscorp.online",
-        "tracker2.dler.org"
+        "tracker.corpscorp.online"
       ],
       "network": [
         "udp"
@@ -65,6 +64,7 @@
         "open.demonii.com",
         "open.tracker.cl",
         "tracker.bittor.pw",
+        "tracker.opentrackr.org",
         "tracker.startwork.cv"
       ],
       "network": [
