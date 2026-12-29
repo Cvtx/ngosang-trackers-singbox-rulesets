@@ -3,18 +3,6 @@
   "rules": [
     {
       "domain": [
-        "tracker2.dler.org"
-      ],
-      "network": [
-        "tcp"
-      ],
-      "port": [
-        80
-      ]
-    },
-    {
-      "domain": [
-        "track3r.site",
         "tracker.aburaya.live"
       ],
       "network": [
@@ -39,7 +27,8 @@
       "domain": [
         "open.stealth.si",
         "tracker-udp.gbitt.info",
-        "tracker.corpscorp.online"
+        "tracker.corpscorp.online",
+        "tracker2.dler.org"
       ],
       "network": [
         "udp"
@@ -76,6 +65,7 @@
     },
     {
       "domain": [
+        "exodus.desync.com",
         "explodie.org",
         "tracker.dler.org",
         "tracker.edkj.club",
