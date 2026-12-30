@@ -5,7 +5,8 @@
       "domain": [
         "open.ftorrent.com",
         "tracker.openwebtorrent.com",
-        "tracker.webtorrent.dev"
+        "tracker.webtorrent.dev",
+        "webtorrent.opentrackr.com"
       ],
       "network": [
         "tcp"
