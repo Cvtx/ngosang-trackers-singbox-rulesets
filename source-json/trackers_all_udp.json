@@ -115,17 +115,6 @@
     },
     {
       "domain": [
-        "tr.btube3.com"
-      ],
-      "network": [
-        "udp"
-      ],
-      "port": [
-        2010
-      ]
-    },
-    {
-      "domain": [
         "tracker.bluefrog.pw"
       ],
       "network": [
@@ -168,7 +157,6 @@
         "tracker.filemail.com",
         "tracker.gmi.gd",
         "tracker.ilibr.org",
-        "tracker.iperson.xyz",
         "tracker.ixuexi.click",
         "tracker.nyaa.net",
         "tracker.nyaa.vc",
