@@ -3,18 +3,6 @@
   "rules": [
     {
       "domain": [
-        "tracker2.dler.org"
-      ],
-      "network": [
-        "tcp"
-      ],
-      "port": [
-        80
-      ]
-    },
-    {
-      "domain": [
-        "t1.hloli.org",
         "track3r.site",
         "tracker.aburaya.live"
       ],
@@ -27,10 +15,7 @@
     },
     {
       "domain": [
-        "tracker.dler.com",
-        "tracker.dler.org",
-        "tracker.edkj.club",
-        "tracker.qu.ax"
+        "tracker.dler.com"
       ],
       "network": [
         "tcp"
@@ -43,24 +28,14 @@
       "domain": [
         "open.stealth.si",
         "tracker-udp.gbitt.info",
-        "tracker.corpscorp.online"
+        "tracker.corpscorp.online",
+        "tracker2.dler.org"
       ],
       "network": [
         "udp"
       ],
       "port": [
         80
-      ]
-    },
-    {
-      "domain": [
-        "tracker.torrent.eu.org"
-      ],
-      "network": [
-        "udp"
-      ],
-      "port": [
-        451
       ]
     },
     {
@@ -82,6 +57,11 @@
       "domain": [
         "exodus.desync.com",
         "explodie.org",
+        "tracker.dler.org",
+        "tracker.edkj.club",
+        "tracker.ixuexi.click",
+        "tracker.qu.ax",
+        "tracker.t-rb.org",
         "tracker.theoks.net"
       ],
       "network": [
